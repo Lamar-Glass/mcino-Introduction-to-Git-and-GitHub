@@ -1,0 +1,6 @@
+theia@theia-lamarvantagl:/home/project/mcino-I
+ntroduction-to-Git-and-GitHub$ git branch -vv
+* bug-fix-revert c207c38 [origin/bug-fix-revert] git reverted
+  bug-fix-typo   3a88033 [origin/bug-fix-typo] bug-fix-typo branch push
+  main           3e128b8 [origin/main] Update
+:

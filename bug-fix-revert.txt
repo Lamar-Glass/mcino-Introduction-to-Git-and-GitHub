@@ -1,0 +1,4 @@
+theia@theia-lamarvantagl:/home/project/mc
+ino-Introduction-to-Git-and-GitHub$ curl -s https://api.gitntroduction-to-Git-and-GitHub$ curl -s https://api.github.com/eloper-skills-network/mcino-Introduction-
+repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/5161 | jq -r '.head.repo.clone_url'
+https://github.com/Lamar-Glass/mcino-Introduction-to-Git-and-GitHub.git
